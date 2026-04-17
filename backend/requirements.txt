@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pydantic
+onnxruntime
+google-generativeai

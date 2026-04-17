@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/__pycache__/
+__pycache__/
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+backend/.env
+
+# Databases
+*.db
+*.sqlite3
+backend/auraretail.db
+
+# Executables & installers
+*.exe
+python_installer.exe
+
+# IDE Configuration
+.vscode/
+
+# Build files
+dist/
+build/
+*.pyc
